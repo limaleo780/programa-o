@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Exercícios de Programação em C</title>
+  <link rel="stylesheet" href="index.css">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #121212;
+      color: white;
+      padding: 40px;
+    }
+    .container {
+      max-width: 900px;
+      margin: auto;
+    }
+    .question {
+      background-color: #1e1e1e;
+      padding: 20px;
+      margin: 20px 0;
+      border-left: 5px solid #00ff88;
+      border-radius: 8px;
+    }
+    .question h2 {
+      margin-top: 0;
+    }
+    .btn {
+      background-color: #00ff88;
+      color: #000;
+      border: none;
+      padding: 8px 16px;
+      border-radius: 4px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+    .btn:hover {
+      background-color: #00cc66;
+    }
+    .code {
+      display: none;
+      background-color: #2a2a2a;
+      padding: 15px;
+      border-radius: 5px;
+      margin-top: 15px;
+      font-family: monospace;
+      white-space: pre-wrap;
+    }
+    a {
+      color: #00ff88;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+  </style>
+  <script>
+    function toggleCode(id) {
+      const codeBlock = document.getElementById(id);
+      codeBlock.style.display = codeBlock.style.display === 'none' ? 'block' : 'none';
+    }
+  </script>
+</head>
+<body>
+  <div class="container">
+    <h1>Exercícios de Programação em C</h1>
+
+    <!-- Questão 1 -->
+    <div class="question">
+      <h2>Questão 1</h2>
+      <p>Dado um número inteiro, imprimir se é positivo, negativo ou zero.</p>
+      <button class="btn" onclick="toggleCode('resposta1')">Ver resposta</button>
+      <div id="resposta1" class="code">
+<code>#include &lt;stdio.h&gt;
+
+int main() {
+    int num;
+    printf("Digite um número inteiro: ");
+    scanf("%d", &num);
+    if (num > 0)
+        printf("Positivo\n");
+    else if (num < 0)
+        printf("Negativo\n");
+    else
+        printf("Zero\n");
+    return 0;
+}</code>
+      </div>
+    </div>
+
+    <!-- Questão 2 -->
+    <div class="question">
+      <h2>Questão 2</h2>
+      <p>Dados três números, imprimir o maior deles utilizando a estrutura de seleção switch.</p>
+      <button class="btn" onclick="toggleCode('resposta2')">Ver resposta</button>
+      <div id="resposta2" class="code">
+<code>#include &lt;stdio.h&gt;
+
+int main() {
+    int a, b, c, maior;
+    printf("Digite três números: ");
+    scanf("%d %d %d", &a, &b, &c);
+    maior = (a > b) ? a : b;
+    maior = (maior > c) ? maior : c;
+    switch (maior) {
+        default:
+            printf("Maior número: %d\n", maior);
+    }
+    return 0;
+}</code>
+      </div>
+    </div>
+
+    <!-- Questão 3 -->
+    <div class="question">
+      <h2>Questão 3</h2>
+      <p>Dadas três notas, verificar se o aluno foi aprovado ou reprovado.</p>
+      <button class="btn" onclick="toggleCode('resposta3')">Ver resposta</button>
+      <div id="resposta3" class="code">
+<code>#include &lt;stdio.h&gt;
+
+int main() {
+    float n1, n2, n3, media;
+    printf("Digite as três notas: ");
+    scanf("%f %f %f", &n1, &n2, &n3);
+    if (n1 < 3) n1 = 0;
+    if (n2 < 3) n2 = 0;
+    if (n3 < 3) n3 = 0;
+    media = (n1 + n2 + n3) / 3;
+    if (media >= 7)
+        printf("Aprovado\n");
+    else
+        printf("Reprovado\n");
+    return 0;
+}</code>
+      </div>
+    </div>
+
+    <!-- Questão 4 -->
+    <div class="question">
+      <h2>Questão 4</h2>
+      <p>Dados dois números, verificar se o primeiro número é divisível pelo segundo número.</p>
+      <button class="btn" onclick="toggleCode('resposta4')">Ver resposta</button>
+      <div id="resposta4" class="code">
+<code>#include &lt;stdio.h&gt;
+
+int main() {
+    int a, b;
+    printf("Digite dois números: ");
+    scanf("%d %d", &a, &b);
+    if (b != 0 && a % b == 0)
+        printf("%d é divisível por %d\n", a, b);
+    else
+        printf("%d não é divisível por %d\n", a, b);
+    return 0;
+}</code>
+      </div>
+    </div>
+
+    <!-- Questão 5 -->
+    <div class="question">
+      <h2>Questão 5</h2>
+      <p>Dado um número de 1 a 7, imprimir o dia da semana correspondente utilizando switch.</p>
+      <button class="btn" onclick="toggleCode('resposta5')">Ver resposta</button>
+      <div id="resposta5" class="code">
+<code>#include &lt;stdio.h&gt;
+
+int main() {
+    int dia;
+    printf("Digite um número de 1 a 7: ");
+    scanf("%d", &dia);
+    switch(dia) {
+        case 1: printf("Domingo\n"); break;
+        case 2: printf("Segunda-feira\n"); break;
+        case 3: printf("Terça-feira\n"); break;
+        case 4: printf("Quarta-feira\n"); break;
+        case 5: printf("Quinta-feira\n"); break;
+        case 6: printf("Sexta-feira\n"); break;
+        case 7: printf("Sábado\n"); break;
+        default: printf("Dia inválido\n");
+    }
+    return 0;
+}</code>
+      </div>
+    </div>
+
+    <!-- Questão 6 -->
+    <div class="question">
+      <h2>Questão 6</h2>
+      <p>Dado um retângulo, verificar se é um quadrado utilizando a estrutura de seleção if-else.</p>
+      <button class="btn" onclick="toggleCode('resposta6')">Ver resposta</button>
+      <div id="resposta6" class="code">
+<code>#include &lt;stdio.h&gt;
+
+int main() {
+    float base, altura;
+    printf("Digite a base e a altura: ");
+    scanf("%f %f", &base, &altura);
+    if (base == altura)
+        printf("É um quadrado\n");
+    else
+        printf("Não é um quadrado\n");
+    return 0;
+}</code>
+      </div>
+    </div>
+
+    <!-- Questão 7 -->
+    <div class="question">
+      <h2>Questão 7</h2>
+      <p>Verificar se a pessoa é maior ou menor de idade.</p>
+      <button class="btn" onclick="toggleCode('resposta7')">Ver resposta</button>
+      <div id="resposta7" class="code">
+<code>#include &lt;stdio.h&gt;
+
+int main() {
+    int idade;
+    printf("Digite a idade: ");
+    scanf("%d", &idade);
+    if (idade >= 18)
+        printf("A pessoa é maior de idade\n");
+    else
+        printf("A pessoa é menor de idade\n");
+    return 0;
+}</code>
+      </div>
+    </div>
+
+    <!-- Questão 8 -->
+    <div class="question">
+      <h2>Questão 8</h2>
+      <p>Verificar se uma nota de 0 a 10 é válida ou inválida.</p>
+      <button class="btn" onclick="toggleCode('resposta8')">Ver resposta</button>
+      <div id="resposta8" class="code">
+<code>#include &lt;stdio.h&gt;
+
+int main() {
+    float nota;
+    printf("Digite a nota: ");
+    scanf("%f", &nota);
+    if (nota >= 0 && nota <= 10)
+        printf("Nota válida\n");
+    else
+        printf("Nota inválida\n");
+    return 0;
+}</code>
+      </div>
+    </div>
+
+    <!-- Questão 9 -->
+    <div class="question">
+      <h2>Questão 9</h2>
+      <p>Converter um valor inteiro em decimal, octal ou hexadecimal com base na escolha do usuário.</p>
+      <button class="btn" onclick="toggleCode('resposta9')">Ver resposta</button>
+      <div id="resposta9" class="code">
+<code>#include &lt;stdio.h&gt;
+
+int main() {
+    int valor, escolha;
+    printf("Digite um número inteiro: ");
+    scanf("%d", &valor);
+    printf("Escolha o formato (1-Decimal, 2-Octal, 3-Hexadecimal): ");
+    scanf("%d", &escolha);
+    switch (escolha) {
+        case 1:
+            printf("Decimal: %d\n", valor);
+            break;
+        case 2:
+            printf("Octal: %o\n", valor);
+            break;
+        case 3:
+            printf("Hexadecimal: %X\n", valor);
+            break;
+        default:
+            printf("Escolha inválida\n");
+    }
+    return 0;
+}</code>
+      </div>
+    </div>
+
+    <!-- Questão 10 -->
+    <div class="question">
+      <h2>Questão 10</h2>
+      <p>Verificar se um número está entre 50 e 100, incluindo os limites.</p>
+      <button class="btn" onclick="toggleCode('resposta10')">Ver resposta</button>
+      <div id="resposta10" class="code">
+<code>#include &lt;stdio.h&gt;
+
+int main() {
+    int num;
+    printf("Digite um número inteiro: ");
+    scanf("%d", &num);
+    if (num >= 50 && num <= 100)
+        printf("Está entre 50 e 100\n");
+    else
+        printf("Não está entre 50 e 100\n");
+    return 0;
+}</code>
+      </div>
+    </div>
+
+    <!-- Questão 10 -->
+    <div class="question">
+      <h2>Questão 10</h2>
+      <p>Calcule a energia de um corpo com base na teoria da relatividade (E = mc²).</p>
+      <button class="btn" onclick="toggleCode('resposta10')">Ver resposta</button>
+      <div id="resposta10" class="code">
+<code>#include &lt;stdio.h&gt;
+
+int main() {
+    double massa, energia, c = 299792458.0;
+    printf("Digite a massa (kg): ");
+    scanf("%lf", &massa);
+    energia = massa * c * c;
+    printf("Energia (J): %.2e\n", energia);
+    return 0;
+}</code>
+      </div><div class="pagination-wrapper">
+  <a href="index.html" class="back-link">← Voltar à página inicial</a>
+  <div class="pagination">
+    <a href="Linguagem C.html" class="page">1</a>
+    <a href="c2.html" class="page">2</a>
+    <a href="c3.html" class="page">3</a>
+    
+    </div>
+  </div>
+</body>
+</html>

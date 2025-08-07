@@ -1,0 +1,73 @@
+body {
+    background-color: #0d1b12; /* Verde bem escuro */
+    color: #e0e0e0; /* Texto claro */
+    font-family: Arial, sans-serif;
+    line-height: 1.8;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 900px;
+    margin: auto;
+    padding: 40px;
+    background-color: #14281d; /* Caixa com verde escuro mais claro */
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0, 255, 136, 0.2);
+}
+
+h1, h2 {
+    color: #00ff88;
+    margin-bottom: 20px;
+}
+
+p {
+    text-align: justify;
+    margin-bottom: 15px;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+ul li {
+    background: rgba(0, 255, 136, 0.1);
+    margin-bottom: 8px;
+    padding: 10px;
+    border-left: 4px solid #00ff88;
+    border-radius: 5px;
+}
+
+strong, .highlight {
+    color: #00ff88;
+}
+.figura {
+    display: block;
+    margin: 20px auto;
+    max-width: 100%;
+    border-radius: 8px;
+    box-shadow: 0 0 15px rgba(0, 255, 136, 0.3);
+}
+
+.legenda {
+    text-align: center;
+    font-size: 14px;
+    color: #ccc;
+    margin-top: 5px;
+}
+.btn-voltar {
+    display: inline-block;
+    margin: 30px auto;
+    padding: 10px 20px;
+    background-color: #00ff88;
+    color: black;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 6px;
+    transition: background-color 0.3s;
+}
+
+.btn-voltar:hover {
+    background-color: #00cc6f;
+}

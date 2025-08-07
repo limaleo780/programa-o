@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>TextCoder.com</title>
+  <link rel="stylesheet" href="index.css">
+  
+  <style>
+    /* Estilo da barra de navegação com imagem */
+    .navbar {
+      background-image: url("img/fundo-barra.jpg"); /* Caminho corrigido */
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 100px 30px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.6);
+      position: relative; 
+      z-index: 1;          
+    }
+
+    .logo {
+      font-size: 22px;
+      font-weight: bold;
+      color: #00ff88;
+    }
+
+    .menu {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      gap: 30px;
+    }
+
+    .menu li {
+      position: relative;
+    }
+
+    .menu li a {
+      color: white;
+      text-decoration: none;
+      padding: 5px 10px 0 10px;
+      display: block;
+    }
+
+    .menu li a:hover {
+      background-color: #333;
+      border-radius: 5px;
+    }
+
+    .submenu {
+      display: none;
+      position: absolute;
+      background-color: #222;
+      top: 100%;
+      left: 0;
+      list-style: none;
+      padding: 10px 0;
+      border-radius: 5px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.5);
+    }
+
+    .submenu li a {
+      padding: 10px 20px;
+      white-space: nowrap;
+    }
+
+    .menu li:hover .submenu {
+      display: block;
+    }
+
+    /* ESTILO DA INTRODUÇÃO */
+    .intro {
+      color: white;
+      background-color: black;
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    .intro h1 {
+      font-size: 32px;
+      margin-bottom: 10px;
+    }
+
+    .intro p {
+      font-size: 18px;
+      opacity: 0.8;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+ <nav class="navbar">
+  <div class="logo">TextCoder</div>
+  <ul class="menu">
+    <!-- Menu Exercícios -->
+    <li class="dropdown">
+      <a href="#">Exercícios</a>
+      <ul class="submenu">
+        <li><a href="Linguagem C.html">C</a></li>
+        <li><a href="python.html">Python</a></li>
+        <li><a href="java.html">Java</a></li>
+      </ul>
+    </li>
+
+    <!-- Menu Ensinamentos -->
+    <li class="dropdown">
+      <a href="#">Ensinamentos</a>
+      <ul class="submenu">
+        <li><a href="Conceitos Básicos.html">Conceitos Básicos </a></li> 
+      </ul>
+    </li>
+  </ul>
+  </nav>
+
+  <!-- INTRODUÇÃO -->
+  <section class="intro">
+    <h1>Bem-vindo ao TextCoder</h1>
+    <p>Dicas e explicações simples para quem quer entender programação de verdade.</p>
+    <img src="./img/5.png" alt="">
+  </section>
+  <footer>
+    <p>© 2025 TextCoder — Desenvolvido por [Leonardo Cunha Lima]</p>
+    <p>contato:limaleonardo64@gmail.com</p>
+</footer>
+
+</body>
+</html>

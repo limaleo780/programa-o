@@ -1,0 +1,110 @@
+body{
+  background-color: black;
+}
+.pagination-wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 40px 50px 20px;
+}
+
+.back-link {
+  color: #00ff88;
+  text-decoration: none;
+  font-size: 16px;
+}
+
+.pagination {
+  display: flex;
+  gap: 15px;
+}
+
+.page {
+  display: inline-block;
+  width: 35px;
+  height: 35px;
+  text-align: center;
+  line-height: 35px;
+  border: 1px solid #00ff88;
+  border-radius: 5px;
+  color: #00ff88;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 18px;
+  transition:  0.3s;
+}
+
+.page:hover {
+  background-color: #00ff88;
+  color: #000;
+}
+.menu {
+  list-style: none;
+  display: flex;
+  gap: 30px; /* separação entre os menus */
+  padding: 0;
+  margin: 0;
+}
+
+.menu li {
+  position: relative;
+}
+
+.menu a {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+  display: block;
+  padding: 10px;
+}
+
+.dropdown:hover .submenu {
+  display: block;
+}
+
+.submenu {
+  display: none;
+  position: absolute;
+  background-color: #1e1e1e;
+  padding: 10px 0;
+  border-radius: 6px;
+  min-width: 150px;
+  top: 100%;
+  left: 0;
+  z-index: 1000;
+}
+
+.submenu li a {
+  color: #fff;
+  text-decoration: none;
+  padding: 8px 20px;
+}
+
+.submenu li a:hover {
+  background-color: #2a2a2a;
+}
+footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background-color: transparent; /* transparente pra não pesar */
+    text-align: center;
+    padding: 5px;
+    font-size: 12px;
+    color: rgba(255, 255, 255, 0.4); /* cor discreta */
+}
+
+footer p {
+    margin: 0;
+}
+
+footer p:hover {
+    color: rgba(0, 255, 136, 0.7);
+}
+.imagem-programador {
+  width: 400px;  /* diminui a largura */
+  height: auto;  /* mantém proporção */
+  display: block;
+  margin: 0 auto; /* centraliza na página */
+}
